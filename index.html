@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"> </script>
+</head>
+<body>
+
+    <Div id="wrapper">
+
+<h2>Question & Solving in JavaScript</h2>
+<!-- <p>Get the current date in Javascript</p> -->
+ <p id="Demo"></p>
+ <button type="button" onclick="document.getElementById('Demo') .innerHTML = Date();">Get current date</button>
+
+ <!-- JavaScript Can Change HTML Content -->
+  <h1 id="demo1">Do bad</h1>
+  <button type="button" onclick="document.getElementById('demo1') .innerHTML ='Do good';">Click and change</button>
+
+  <!-- JavaScript Can Change HTML Attribute Values -->
+   <!-- <button type="button" onclick="document.getElementById('img') .src ='image/pic_bulbon.png'">On</button>
+   <img id="img" src="image/pic_bulboff1.png" alt="" srcset="" width="20%" height="20%">
+   <button type="button" onclick="document.getElementById('img') .src ='image/pic_bulboff1.png'">Off</button> -->
+
+
+   <button type="button" onclick="document.getElementById('img') .src = 'image/pic_bulbon.png';">bright</button>
+   <img id="img" src="image/pic_bulboff1.png" alt="" srcset="" width="20%" height="20%">
+   <button type="button" onclick="document.getElementById('img') .src = 'image/pic_bulboff1.png'">Off</button>
+
+   <!-- JavaScript Can Change HTML Styles (CSS) -->
+    <p id="Fontsize">Wole will surely make it far & big in Life </p>
+    <button type="button" onclick="document.getElementById('Fontsize') .style.fontSize = '40px';">Soon</button>
+
+
+    <!-- JavaScript Can Hide HTML Elements -->
+     <p id="hide" style="display:none">Badluck </p>
+     <button type="button" onclick="document.getElementById('hide') .style.display ='block';" > Don't display</button>
+
+     <!-- <h2>Write html in JavaScript body</h2> -->
+      <p id="writeinjs"></p>
+     <button type="button" onclick="document.getElementById('writeinjs') .innerHTML ='Write html in Javascript code.';">Belive</button>
+
+     <!-- <h2>JavaScript in External js code/h2> -->
+        <!-- External JavaScript Advantages
+Placing scripts in external files has some advantages:
+
+It separates HTML and code
+It makes HTML and JavaScript easier to read and maintain
+Cached JavaScript files can speed up page loads
+To add several script files to one page  - use several script tags: -->
+
+
+        <!-- <p id="demo">Dont Run</p>
+        <button type="button" onclick="myFunction()">Try in</button> -->
+        <!-- using of document.write in js -->
+
+   <p id="demo2"></p>
+   <button type="button" onclick="myCalculate()">calculate</button>
+
+   <p class="rem"></p>
+   <button type="button" onclick="document.write(30 + 60);">Run it</button>
+    <button type="button" onclick="cal()">It will work</button>
+
+     <button type="button" onclick="vol()">Console</button>
+
+     <p>A computer program is a list of instruction to be executed by a computer program.</p>
+
+     <p id="demo4"></p>
+     <p id="demo5"></p>
+     <p id="demo6"></p>
+     <p id="demo7"></p>
+     <p id="demo8"></p>
+     <p id="demo9"></p>
+     <p id="demo10"></p>
+     <p id="demo11"></p>
+     <p id="demo12"></p>
+     <p id="demo13"></p>
+     <p id="demo14"></p>
+      <p id="demo15"></p>
+     <button type="button" onclick="assign()">Multiply</button>
+     <button type="button" onclick="info()">My names</button>
+     <button type="button" onclick="getdouble()">Click</button>
+     <button type="button" onclick="per()">My late parent details</button>
+     <button type="button" onclick="this.innerHTML = Date()">Today dates</button>
+     <button type="button" onmouseenter="this.style.color = 'green';">color</button>
+     <button type="button" onclick="arr()">Info</button>
+
+     <p id="free"></p>
+
+<button type="button" onclick="rem()">Clickme</button>
+<button type="button" onclick="cals()">Return</button>
+<!-- <button type="button" onclick="toCelcius()">Get</button> -->
+
+    </Div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
