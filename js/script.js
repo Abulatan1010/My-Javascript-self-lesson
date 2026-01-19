@@ -118,7 +118,7 @@ function assign(){
     // console.log is use to get the data information inside the browser
     console.log(z);
 }
-var parent 
+var parent
 person1 = 'Mr Ejoor Abulatan' + " ";
 person2 = 'Mrs Esther Abulatan';
 parent = person1 + person2 ;
@@ -131,7 +131,7 @@ function per(){
     console.log(parent);
 }
 
-// How to use increment and decrement operator 
+// How to use increment and decrement operator
 
 var x = 7
 x++;
@@ -209,7 +209,7 @@ console.log(cal2(100, 70, 2))
 // This line of codes will multiply , divide and substract by using return of A1 , B2 , C1 , D4
 function cals(A1 , B1 , C1, D4){
     return A1 * B1 / C1 - D4;
-    
+
 
 }
 // document.getElementById('demo11') .innerHTML = cals;
@@ -235,7 +235,7 @@ console.log(toCelsius(77));
 // ;
 
 
-// Javascript Object 
+// Javascript Object
 // Objects are variables too. But objects can contain many values.
 
 // This an Object literal
@@ -392,12 +392,198 @@ var money1 = [2000, 5000, 8000];
 var totalm = money1.length;
 text = '<ul>';
  for(var i = 0; i < totalm; i++){
-   text += '<li>' + money1[i] + '</li>';
+   text += '<li>' +" This are the monthly payment for this months" + "<br> " + money1[i] + '</li>';
  }
 
  text += '</ul>';
 console.log(text);
 document.getElementById('demo15') .innerHTML = text;
+
+
+
+var stocks , text, i, stocklength;
+ stocks = ['Gold', 'Sliver', 'Diamond', ' Bronze']
+ stocklength = stocks.length;
+
+ text = '<ul>';
+ for (var i = 0; i < stocklength; i++){
+    text += '<li>' + 'This are the available stocks for today :' + " " + stocks[i] +'</li>';
+
+ }
+
+ text += '</u>';
+console.log(text);
+// document.getElementById('demo16') .innerHTML = text;
+
+
+
+var career = [
+    'Frontend Engineer',
+    'Web Developer',
+    'IT Support',
+    'Customer Representative']
+
+var olawolecareers = career.length;
+
+for (var i = 0; i < olawolecareers; i++ ){
+    console.log("I'm a " + career[i]);
+
+document.getElementById('demo16') .innerHTML = + career[i];
+
+}
+
+
+var countries,count, text, i;
+ countries = ['Nigerian', 'Canada', 'United State'];
+ count = countries.length;
+ text = '<table>';
+ for (var i = 0; i < count ; i++){
+
+    text += '<tr>' + '<th>' + '' + '</th>' + '</tr>' + countries[i];
+
+
+
+
+ }
+
+ text += '</table>';
+
+ console.log(text);
+ document.getElementById('demo17') .innerHTML = text;
+
+
+
+
+ var data = ['name :Olawole Samuel Abulatan', 'age: 27 years old', 'degree: HND', 'career: Frontend Engineer']
+ mydata = data.length;
+
+ for(var i = 0; i < mydata; i++){
+    console.log('personal detail' + " " + data[i]);
+    document.getElementById('demo18') .innerHTML = 'personal detail' + " " + data[i];
+
+ }
+
+
+// Looping Array Elements
+// The safest way to loop through an array, is using a for loop:
+var payment, record, i , text;
+ payment = ['January:$500,000','February:$700,000:', 'March:$800,000', 'April:$700,000', 'May: $800,000','June: $900,000'];
+record = payment.length;
+text = '<ul>';
+for (var i = 0; i < record; i++){
+    text += '<li>' + "Wolez ventures limited monthly income for :" + " " + payment[i];
+
+}
+
+text += '</ul>';
+document.getElementById('demo19') .innerHTML = text;
+
+
+console.log(text);
+
+// You can also use the Array.forEach() function:
+/* <p>Array.forEach() calls a function for each array element.</p>
+
+<p>Array.forEach() is not supported in Internet Explorer 8 or earlier.</p> */
+
+
+let clothbrands , texts;
+clothbrands = ['Gucci', 'High Fashion', 'Balenciaga'];
+texts = '<ul>';
+
+clothbrands.forEach(Brands);
+texts += '</ul>';
+ document.getElementById('demo19') .innerHTML = texts;
+
+ function Brands(Brandstype){
+    texts += '<h2> Global Brands </h2>' + '<li>'+ Brandstype  + '</li>';
+    // texts += '<li>'+ Brandstype  + '</li>';
+
+ }
+
+// Foreach
+  let Televisiondevices, text2, tvdevices;
+   Televisiondevices = ['Lg Tv', 'Samsung Tv', 'Panasonic Tv'];
+   tvdevices = Televisiondevices.length;
+
+   text2 = '<ul>';
+Televisiondevices.forEach(TvBrands);
+
+text +='</ul>';
+console.log(text2);
+
+function TvBrands(values){
+text2+= '<li>' + "Available Television to sell:"+  " " + values;
+};
+
+/* <p>The push method appends a new element to an array.</p> */
+
+
+var hotplatype = ['Round hotplate', 'Reactangle hotplate'];
+
+document.getElementById("demo20") .innerHTML = hotplatype;
+
+function arry(){
+    hotplatype.push('Triangle hotplate');
+    document.getElementById('demo20') .innerHTML = hotplatype;
+}
+
+
+
+
+// New element can also be added to an array using the length property:
+/* <p>The length property provides an easy way to append new elements to an array without using the push() method.</p> */
+
+const rules = ['Wake early ']
+ document.getElementById('demo21') .innerHTML = rules;
+
+ function arr1(){
+    rules [rules.length] = ' Pray and Code before the sunrise';
+    document.getElementById('demo21') .innerHTML = rules + typeof rules;
+ }
+
+   
+
+var moon , text, Flen, i ;
+moon = [ 1, 2 ,53];
+Flen = moon.length;
+Flen [Flen.length] = 7;
+text = " ";
+for (var i = 0; i < Flen; i++){
+    text += 'Count the moon with code life:' + moon[i];
+    
+console.log(text + typeof moon + "" instanceof Array);
+
+
+}
+
+
+
+// When to Use Arrays. When to use Objects.
+// JavaScript does not support associative arrays.
+// You should use objects when you want the element names to be strings (text).
+// You should use arrays when you want the element names to be numbers.
+
+var cars = ["Volvo", "Jeep", "Mercedes"];
+alert(cars.length);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
